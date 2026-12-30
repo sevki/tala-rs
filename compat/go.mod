@@ -6,7 +6,7 @@ require github.com/d2lang/d2 v0.9.0
 
 require (
 	github.com/PuerkitoBio/goquery v1.12.0 // indirect
-	github.com/andybalholm/brotli v1.2.2 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/andybalholm/cascadia v1.3.4 // indirect
 	github.com/d2lang/mathjax-go v0.1.0 // indirect
 	github.com/d2lang/util-go v0.2.0 // indirect
